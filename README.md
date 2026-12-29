@@ -1,7 +1,6 @@
 
 # RepKnox
-
-![RepKnox Banner](./banner.png)
+![RepKnox Banner](./banner.png.png)
 
 ### AI-Powered Defense Against Fake Reviews & Extortion
 
